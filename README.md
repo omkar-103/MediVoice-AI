@@ -19,9 +19,11 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1kTO8ZGosUdZl4d5cZ_EfyriVVH31zDpV/view?usp=sharing">
-    <img src="https://img.shields.io/badge/▶️ WATCH DEMO VIDEO (CLICK HERE)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" height="170"/>
+    <img src="https://img.shields.io/badge/▶️ WATCH DEMO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="40%" height="60"/>
   </a>
 </p>
+
+
 
 ---
 
@@ -176,9 +178,8 @@ medivoice-ai/
 
 ## 🎬 Demo Video
 
-[![MediVoice AI Demo](thumbnail-image)](link-to-youtube)
-
-**Watch the full demo:** [YouTube Link](your-link)
+🎥 **Watch the full demo:**  
+https://drive.google.com/file/d/1kTO8ZGosUdZl4d5cZ_EfyriVVH31zDpV/view?usp=sharing
 
 ---
 
@@ -261,7 +262,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ If you find this project helpful, please give it a star!**
 
-Made with ❤️ for Techfest 2025-26
+Made with ❤️ by **Omkar Parelkar** for Techfest 2025–26  
+<br>
+🔗 **LinkedIn:** [Omkar Parelkar](https://www.linkedin.com/in/omkar)
 
 </div>
 
