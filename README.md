@@ -12,7 +12,19 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[🎥 Watch Demo](link-to-video) • [🚀 Try Live](link-if-deployed) • [📖 Documentation](#documentation)
+
+
+
+## 🎥 Live Demo
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1kTO8ZGosUdZl4d5cZ_EfyriVVH31zDpV/view?usp=sharing">
+    <img src="https://img.shields.io/badge/▶️ WATCH DEMO VIDEO (CLICK HERE)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="100%" height="170"/>
+  </a>
+</p>
+
+---
+
 
 </div>
 
