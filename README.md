@@ -2,7 +2,8 @@
 
 <div align="center">
 
-![MediVoice AI Banner](link-to-banner-image)
+![MediVoice AI Banner](https://res.cloudinary.com/dr59elrhw/image/upload/v1764925411/xzyexvvdsrywp5nzlmpd.png)
+
 
 **Your 24/7 AI-Powered Voice Medical Triage Assistant**
 
